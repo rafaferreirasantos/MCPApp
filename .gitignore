@@ -1,0 +1,29 @@
+# Arquivos de compilação e dependências do .NET
+[Bb]in/
+[Oo]bj/
+
+# Configurações e arquivos temporários de IDEs (VS Code, Visual Studio, Rider, Cursor)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.vs/
+.idea/
+*.user
+*.suo
+
+# Banco de dados local (SQLite)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Arquivos do sistema operacional (macOS / Windows)
+.DS_Store
+Thumbs.db
+
+# Logs e arquivos temporários
+*.log
+tmp/

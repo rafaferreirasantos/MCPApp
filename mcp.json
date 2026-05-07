@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "NotesMCP": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--verbosity",
+        "quiet",
+        "--project",
+        "/Users/rafael/Dev/learning/MCPServer/MCPApp"
+      ]
+    }
+  }
+}
